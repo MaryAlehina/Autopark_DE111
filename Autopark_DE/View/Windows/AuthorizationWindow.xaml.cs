@@ -88,7 +88,7 @@ namespace Autopark_DE.View.Windows
                             failedEntryCount = 0;
                             SistemUser userToBlock = App.context.SistemUser.FirstOrDefault(systemUser => systemUser.Login == LoginTb.Text);
                             userToBlock.IsBlocked = true;
-                            App.context.SaveChanges();
+                            App.context.SaveChanges();    
                         }
                     }
                 }
